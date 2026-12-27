@@ -17,6 +17,8 @@ html, body {
   width: 100%;
   height: 100%;
   background: #111;
+  overflow: hidden;
+  overscroll-behavior: none;
 }
 
 .viewport {
@@ -25,6 +27,8 @@ html, body {
   height: 100dvh;
   overflow: auto;
   -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-x pan-y;
   background: white;
 }
 
@@ -49,6 +53,7 @@ iframe {
 <div class="viewport">
   <div class="sheet">
     <iframe
+      title="Green Hell Endurance Standings"
       src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSMvOMVV31S1tEs5ujO0-8Lr7DCA_KgpY3xZvIxnkEcn7OXOPzrb5PzT3GXTIHz-C-CgugP2rX9CQA2/pubhtml?gid=1037075768&single=true&widget=true&headers=false"
       scrolling="yes">
     </iframe>
@@ -56,4 +61,3 @@ iframe {
 </div>
 </body>
 </html>
-
